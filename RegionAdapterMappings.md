@@ -6,7 +6,7 @@ protected override void ConfigureRegionAdapterMappings(RegionAdapterMappings reg
         base.ConfigureRegionAdapterMappings(regionAdapterMappings);
         regionAdapterMappings.RegisterMapping(typeof(Ribbon),
             (IRegionAdapter)Container.Resolve(typeof(RibbonRegionAdapter)));
-        regionAdapterMappings.RegisterMapping(typeof(Backstage), 
+        regionAdapterMappings.RegisterMapping(typeof(BackstageTabControl), 
             (IRegionAdapter)Container.Resolve(typeof(BackstageTabControlRegionAdapter)));
         regionAdapterMappings.RegisterMapping(typeof(RibbonMenu), 
             (IRegionAdapter)Container.Resolve(typeof(RibbonMenuRegionAdapter)));
